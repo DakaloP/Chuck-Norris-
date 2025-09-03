@@ -55,3 +55,17 @@ async function fetchJoke() {
 		console.error(error);
 	}
 }
+//Logout Button 
+document.addEventListener('DOMContentLoaded', function () {
+	const logoutBtn = document.getElementById('logout-btn');
+
+	logoutBtn.addEventListener('click', function () {
+		
+		localStorage.clear();
+
+
+		alert('You have been logged out.');
+
+		window.location.href = '/login.html'; 
+	});
+});
